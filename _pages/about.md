@@ -30,7 +30,7 @@ My earlier research explored robustness and fairness, including the theoretical 
 
 - 2022-Present: Ph.D. Student in Artificial Intelligence at Renmin University of China.-->
 
-<!--
+
 # Preprints
 ---
 
@@ -42,11 +42,11 @@ My earlier research explored robustness and fairness, including the theoretical 
 <br>
 arXiv preprint arXiv:2605.05710
 
-### [On Weak-to-Strong Generalization and f-Divergence](https://arxiv.org/pdf/2506.03109)
+### [On Weak-to-Strong Generalization and f-Divergence](https://arxiv.org/pdf/2506.03109v2)
 
 **Wei Yao\***, Gengze Xu\*, Huayi Tang, Wenkai Yang, Donglin Di, Ziqiao Wang, Yong Liu\#
 <br>
-arXiv preprint arXiv:2506.03109-->
+arXiv preprint arXiv:2506.03109
 
 
 # Selected Publications
