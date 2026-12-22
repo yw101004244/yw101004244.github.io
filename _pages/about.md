@@ -36,6 +36,12 @@ My earlier research explored robustness and fairness, including the theoretical 
 
 (\* indicates equal contribution, \# indicates corresponding authors)
 
+### [Theoretical Analysis of On-Policy Distillation: Generalization and Pass@k](https://arxiv.org/pdf/2612.33415)
+
+**Wei Yao\***, Zhenxing Dou\*, Yong Liu#
+<br>
+arXiv preprint arXiv:2612.33415
+
 ### [On the Blessing of Pre-training in Weak-to-Strong Generalization](https://arxiv.org/pdf/2605.05710)
 
 **Wei Yao**, Wang Zhaoyang, Gengze Xu, Chen Qian, Dongrui Liu, Ziqiao Wang, Yong Liu\#, Yunbei Xu\#
