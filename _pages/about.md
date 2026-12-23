@@ -72,7 +72,7 @@ Gengze Xu\*, **Wei Yao\***, Ziqiao Wang\#, Yong Liu\#
 <br>
 **ACL 2025** (Findings)
 
-### [Understanding Model Ensemble in Transferable Adversarial Attack](https://openreview.net/pdf?id=ysVDe6JGGs)
+### [Understanding Model Ensemble in Transferable Adversarial Attack](https://arxiv.org/pdf/2410.06851v4)
 
 **Wei Yao\***, Zeliang Zhang\*, Huayi Tang, Yong Liu\#
 <br>
